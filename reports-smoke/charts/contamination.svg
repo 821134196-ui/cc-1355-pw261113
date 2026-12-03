@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="540" viewBox="0 0 1020 540" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" role="img" aria-label="参数段反馈串用最小复现：稀疏回访阶段的读量">
+<title>参数段反馈串用最小复现：稀疏回访阶段的读量</title>
+<desc>2000 行迷你表，p=0 密集（1200 行，scan 优），p=15 稀疏（3 行，index 优）。</desc>
+<rect x="0" y="0" width="1020" height="540" fill="#fcfcfb"/>
+<text x="72" y="32" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">同一初始段内的两种密度：不分裂则稀疏参数被密集反馈拖累</text>
+<rect x="72" y="46" width="13" height="13" rx="2" fill="#52514e" stroke="none" stroke-width="1.0" stroke-opacity="1.0"></rect>
+<text x="106" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">Oracle 逐参数最优</text>
+<rect x="232.8" y="46" width="13" height="13" rx="2" fill="#e34948" stroke="none" stroke-width="1.0" stroke-opacity="1.0"></rect>
+<text x="266.8" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">按语句复用·1 条计划</text>
+<rect x="402.48" y="46" width="13" height="13" rx="2" fill="#eb6834" stroke="none" stroke-width="1.0" stroke-opacity="1.0"></rect>
+<text x="436.48" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">固定 16 区间</text>
+<rect x="527.04" y="46" width="13" height="13" rx="2" fill="#2a78d6" stroke="none" stroke-width="1.0" stroke-opacity="1.0"></rect>
+<text x="561.04" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">自适应区间·渐进重编译</text>
+<line x1="72" y1="416" x2="990" y2="416" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="420" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">0</text>
+<line x1="72" y1="336" x2="990" y2="336" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="340" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">150</text>
+<line x1="72" y1="256" x2="990" y2="256" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="260" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">300</text>
+<line x1="72" y1="176" x2="990" y2="176" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="180" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">450</text>
+<line x1="72" y1="96" x2="990" y2="96" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="100" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">600</text>
+<line x1="72" y1="96" x2="72" y2="416" stroke="#b9b6ab" stroke-width="1.2" stroke-opacity="1.0" stroke-linecap="round"></line>
+<line x1="72" y1="416" x2="990" y2="416" stroke="#b9b6ab" stroke-width="1.2" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="26" y="256" font-size="12" fill="#52514e" text-anchor="middle" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" transform="rotate(-90 26 256)">阶段合计页读量（页）</text>
+<rect x="142" y="378.667" width="34" height="37.3333" rx="3" fill="#52514e" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>① 稀疏预热｜Oracle 精确最优｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="159" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<rect x="186" y="378.667" width="34" height="37.3333" rx="3" fill="#e34948" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>① 稀疏预热｜按语句复用·1 条计划｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="203" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<rect x="230" y="378.667" width="34" height="37.3333" rx="3" fill="#eb6834" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>① 稀疏预热｜固定 16 区间｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="247" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<rect x="274" y="378.667" width="34" height="37.3333" rx="3" fill="#2a78d6" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>① 稀疏预热｜自适应区间·渐进重编译｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="291" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<text x="225" y="442" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">① 稀疏预热</text>
+<text x="225" y="462" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">p=15 × 10（先建索引反馈）</text>
+<rect x="448" y="177.067" width="34" height="238.933" rx="3" fill="#52514e" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>② 密集参数进入｜Oracle 精确最优｜合计读量 448 页（该阶段 Oracle 448）</title></rect>
+<text x="465" y="170.067" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">448</text>
+<rect x="492" y="163.2" width="34" height="252.8" rx="3" fill="#e34948" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>② 密集参数进入｜按语句复用·1 条计划｜合计读量 474 页（该阶段 Oracle 448）</title></rect>
+<text x="509" y="156.2" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">474</text>
+<rect x="536" y="163.2" width="34" height="252.8" rx="3" fill="#eb6834" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>② 密集参数进入｜固定 16 区间｜合计读量 474 页（该阶段 Oracle 448）</title></rect>
+<text x="553" y="156.2" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">474</text>
+<rect x="580" y="135.467" width="34" height="280.533" rx="3" fill="#2a78d6" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>② 密集参数进入｜自适应区间·渐进重编译｜合计读量 526 页（该阶段 Oracle 448）</title></rect>
+<text x="597" y="128.467" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">526</text>
+<text x="531" y="442" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">② 密集参数进入</text>
+<text x="531" y="462" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">p=0 × 14（反馈把作用域翻成 scan）</text>
+<rect x="754" y="378.667" width="34" height="37.3333" rx="3" fill="#52514e" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>③ 稀疏参数回访｜Oracle 精确最优｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="771" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<rect x="798" y="245.333" width="34" height="170.667" rx="3" fill="#e34948" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>③ 稀疏参数回访｜按语句复用·1 条计划｜合计读量 320 页（该阶段 Oracle 70）</title></rect>
+<text x="815" y="238.333" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">320</text>
+<rect x="842" y="245.333" width="34" height="170.667" rx="3" fill="#eb6834" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>③ 稀疏参数回访｜固定 16 区间｜合计读量 320 页（该阶段 Oracle 70）</title></rect>
+<text x="859" y="238.333" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">320</text>
+<rect x="886" y="378.667" width="34" height="37.3333" rx="3" fill="#2a78d6" stroke="none" stroke-width="1.0" stroke-opacity="1.0"><title>③ 稀疏参数回访｜自适应区间·渐进重编译｜合计读量 70 页（该阶段 Oracle 70）</title></rect>
+<text x="903" y="371.667" font-size="11" fill="#0b0b0b" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">70</text>
+<text x="837" y="442" font-size="13" fill="#0b0b0b" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">③ 稀疏参数回访</text>
+<text x="837" y="462" font-size="11" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">p=15 × 10（串用 vs 隔离的分水岭）</text>
+<text x="24" y="524" font-size="11" fill="#52514e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">结果：阶段③ statement 与固定段均为 320 读（10 次全表扫描，Oracle 仅 70）；adaptive 在 step=10 把 seg-00 拆为 [0,7]/[8,15]，p=15 子段全程索引，70=Oracle。</text>
+</svg>

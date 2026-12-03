@@ -1,0 +1,384 @@
+{
+  "facts": {
+    "n_rows": 2000,
+    "heap_pages": 32,
+    "dense_p": 0,
+    "dense_count": 1200,
+    "dense_scan_reads": 32,
+    "dense_index_reads": 45,
+    "dense_oracle_plan": "full_scan",
+    "sparse_p": 15,
+    "sparse_count": 3,
+    "sparse_scan_reads": 32,
+    "sparse_index_reads": 7,
+    "sparse_oracle_plan": "index_scan",
+    "sequence": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ]
+  },
+  "results": {
+    "statement": {
+      "name": "statement",
+      "key_mode": "statement",
+      "adaptive": false,
+      "phases": {
+        "sparse-first": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 0,
+            "index_scan": 10
+          },
+          "reads": 70,
+          "oracle_reads": 70,
+          "excess": 0
+        },
+        "dense-entry": {
+          "queries": 14,
+          "plans": {
+            "full_scan": 12,
+            "index_scan": 2
+          },
+          "reads": 474,
+          "oracle_reads": 448,
+          "excess": 26
+        },
+        "sparse-revisit": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 10,
+            "index_scan": 0
+          },
+          "reads": 320,
+          "oracle_reads": 70,
+          "excess": 250
+        }
+      },
+      "revisit_plans": [
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan"
+      ],
+      "revisit_segment_ids": [
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__",
+        "__statement__"
+      ],
+      "revisit_reads": 320,
+      "revisit_oracle": 70,
+      "total_reads": 864,
+      "total_oracle": 588,
+      "splits": [],
+      "recompile_log": [
+        {
+          "step": 12,
+          "key": [
+            "stmt",
+            "q_events_by_k"
+          ],
+          "segment": null,
+          "old_plan": "index_scan",
+          "new_plan": "full_scan",
+          "reason": "feedback",
+          "compile_count": 2
+        }
+      ],
+      "final_cache": [
+        {
+          "key": [
+            "stmt",
+            "q_events_by_k"
+          ],
+          "segment": null,
+          "plan": "full_scan",
+          "state": "fresh",
+          "hits": 33,
+          "compile_count": 2,
+          "stats_recompiles": 0,
+          "feedback_recompiles": 1,
+          "bytes": 1617,
+          "stats_version": 1,
+          "feedback_samples": 12,
+          "reason": "stats全域均值=20 + 段内反馈EWMA=202（反馈权重0.50, n=12）；估算代价 scan=32 index=35 -> full_scan"
+        }
+      ]
+    },
+    "range-fixed": {
+      "name": "range-fixed",
+      "key_mode": "segment",
+      "adaptive": false,
+      "phases": {
+        "sparse-first": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 0,
+            "index_scan": 10
+          },
+          "reads": 70,
+          "oracle_reads": 70,
+          "excess": 0
+        },
+        "dense-entry": {
+          "queries": 14,
+          "plans": {
+            "full_scan": 12,
+            "index_scan": 2
+          },
+          "reads": 474,
+          "oracle_reads": 448,
+          "excess": 26
+        },
+        "sparse-revisit": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 10,
+            "index_scan": 0
+          },
+          "reads": 320,
+          "oracle_reads": 70,
+          "excess": 250
+        }
+      },
+      "revisit_plans": [
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan",
+        "full_scan"
+      ],
+      "revisit_segment_ids": [
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00",
+        "seg-00"
+      ],
+      "revisit_reads": 320,
+      "revisit_oracle": 70,
+      "total_reads": 864,
+      "total_oracle": 588,
+      "splits": [],
+      "recompile_log": [
+        {
+          "step": 12,
+          "key": [
+            "seg",
+            "q_events_by_k",
+            "seg-00"
+          ],
+          "segment": "seg-00",
+          "old_plan": "index_scan",
+          "new_plan": "full_scan",
+          "reason": "feedback",
+          "compile_count": 2
+        }
+      ],
+      "final_cache": [
+        {
+          "key": [
+            "seg",
+            "q_events_by_k",
+            "seg-00"
+          ],
+          "segment": "seg-00",
+          "plan": "full_scan",
+          "state": "fresh",
+          "hits": 33,
+          "compile_count": 2,
+          "stats_recompiles": 0,
+          "feedback_recompiles": 1,
+          "bytes": 1683,
+          "stats_version": 1,
+          "feedback_samples": 12,
+          "reason": "stats区间均值[0,15]=20 + 段内反馈EWMA=202（反馈权重0.50, n=12）；估算代价 scan=32 index=35 -> full_scan"
+        }
+      ]
+    },
+    "range-adaptive": {
+      "name": "range-adaptive",
+      "key_mode": "segment",
+      "adaptive": true,
+      "phases": {
+        "sparse-first": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 0,
+            "index_scan": 10
+          },
+          "reads": 70,
+          "oracle_reads": 70,
+          "excess": 0
+        },
+        "dense-entry": {
+          "queries": 14,
+          "plans": {
+            "full_scan": 8,
+            "index_scan": 6
+          },
+          "reads": 526,
+          "oracle_reads": 448,
+          "excess": 78
+        },
+        "sparse-revisit": {
+          "queries": 10,
+          "plans": {
+            "full_scan": 0,
+            "index_scan": 10
+          },
+          "reads": 70,
+          "oracle_reads": 70,
+          "excess": 0
+        }
+      },
+      "revisit_plans": [
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan",
+        "index_scan"
+      ],
+      "revisit_segment_ids": [
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R",
+        "seg-00-R"
+      ],
+      "revisit_reads": 70,
+      "revisit_oracle": 70,
+      "total_reads": 666,
+      "total_oracle": 588,
+      "splits": [
+        {
+          "step": 10,
+          "parent": "seg-00",
+          "lo": 0,
+          "hi": 15,
+          "boundary": 8,
+          "left": "0-7",
+          "right": "8-15",
+          "reason": "feedback_heterogeneity"
+        }
+      ],
+      "recompile_log": [
+        {
+          "step": 16,
+          "key": [
+            "seg",
+            "q_events_by_k",
+            "seg-00-L"
+          ],
+          "segment": "seg-00-L",
+          "old_plan": "index_scan",
+          "new_plan": "full_scan",
+          "reason": "feedback",
+          "compile_count": 2
+        }
+      ],
+      "final_cache": [
+        {
+          "key": [
+            "seg",
+            "q_events_by_k",
+            "seg-00-L"
+          ],
+          "segment": "seg-00-L",
+          "plan": "full_scan",
+          "state": "fresh",
+          "hits": 12,
+          "compile_count": 2,
+          "stats_recompiles": 0,
+          "feedback_recompiles": 1,
+          "bytes": 1685,
+          "stats_version": 1,
+          "feedback_samples": 6,
+          "reason": "stats区间均值[0,7]=20 + 段内反馈EWMA=1200（反馈权重0.25, n=6）；估算代价 scan=32 index=38 -> full_scan"
+        },
+        {
+          "key": [
+            "seg",
+            "q_events_by_k",
+            "seg-00-R"
+          ],
+          "segment": "seg-00-R",
+          "plan": "index_scan",
+          "state": "fresh",
+          "hits": 9,
+          "compile_count": 1,
+          "stats_recompiles": 0,
+          "feedback_recompiles": 0,
+          "bytes": 1686,
+          "stats_version": 1,
+          "feedback_samples": 10,
+          "reason": "stats区间均值[8,15]=20 + 段内反馈EWMA=3（反馈权重0.42, n=10）；估算代价 scan=32 index=15 -> index_scan"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" role="img" aria-label="统计刷新后的重编译进度：预算 1 条目/步 vs 无限预算">
+<title>统计刷新后的重编译进度：预算 1 条目/步 vs 无限预算</title>
+<desc>纵轴为累计 stats 重编译条目；底部 rug 标记 adaptive 仍服务旧计划的查询。</desc>
+<rect x="0" y="0" width="1120" height="500" fill="#fcfcfb"/>
+<text x="72" y="32" font-size="17" fill="#0b0b0b" text-anchor="start" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">渐进重编译窗口：同一批失效条目，预算决定收敛速度</text>
+<line x1="72" y1="54" x2="98" y2="54" stroke="#eb6834" stroke-width="2.8" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="106" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">固定 16 区间</text>
+<line x1="198.56" y1="54" x2="224.56" y2="54" stroke="#2a78d6" stroke-width="2.8" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="232.56" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">自适应区间·渐进重编译</text>
+<line x1="383.92" y1="54" x2="409.92" y2="54" stroke="#6250d6" stroke-width="2.8" stroke-dasharray="6 3" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="417.92" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">自适应区间·全量重编译</text>
+<line x1="569.28" y1="54" x2="595.28" y2="54" stroke="#52514e" stroke-width="2.8" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="603.28" y="58" font-size="12.0" fill="#0b0b0b" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">adaptive 旧计划服务查询 rug（4 次）</text>
+<line x1="72" y1="396" x2="952" y2="396" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="400" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">0</text>
+<line x1="72" y1="336" x2="952" y2="336" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="340" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">2</text>
+<line x1="72" y1="276" x2="952" y2="276" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="280" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">4</text>
+<line x1="72" y1="216" x2="952" y2="216" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="220" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">6</text>
+<line x1="72" y1="156" x2="952" y2="156" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="160" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">8</text>
+<line x1="72" y1="96" x2="952" y2="96" stroke="#e4e2da" stroke-width="1" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="62" y="100" font-size="11" fill="#52514e" text-anchor="end" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">10</text>
+<line x1="72" y1="96" x2="72" y2="396" stroke="#b9b6ab" stroke-width="1.2" stroke-opacity="1.0" stroke-linecap="round"></line>
+<line x1="72" y1="396" x2="952" y2="396" stroke="#b9b6ab" stroke-width="1.2" stroke-opacity="1.0" stroke-linecap="round"></line>
+<text x="26" y="246" font-size="12" fill="#52514e" text-anchor="middle" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" transform="rotate(-90 26 246)">累计统计重编译条目（条）</text>
+<text x="512" y="472" font-size="12" fill="#52514e" text-anchor="middle" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">refresh 阶段查询序号（ANALYZE 之后）</text>
+<polyline points="79.3333,396 79.3333,396 79.3333,366 94,366 94,336 108.667,336 108.667,306 123.333,306 123.333,276 138,276 138,246 152.667,246 152.667,216 167.333,216 167.333,186 944.667,186" fill="none" stroke="#eb6834" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="1.0"><title>固定 16 区间：refresh 内统计重编译 7 条（每条目重编译记一次事件）</title></polyline>
+<polyline points="79.3333,396 79.3333,396 79.3333,366 94,366 94,336 108.667,336 108.667,306 123.333,306 123.333,276 138,276 138,246 152.667,246 152.667,216 167.333,216 167.333,186 182,186 182,156 196.667,156 196.667,126 211.333,126 211.333,96 944.667,96" fill="none" stroke="#2a78d6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="1.0"><title>自适应区间·渐进重编译：refresh 内统计重编译 10 条（每条目重编译记一次事件）</title></polyline>
+<polyline points="79.3333,396 79.3333,396 79.3333,96 944.667,96" fill="none" stroke="#6250d6" stroke-width="2.6" stroke-dasharray="6 3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="1.0"><title>自适应区间·全量重编译：refresh 内统计重编译 10 条（每条目重编译记一次事件）</title></polyline>
+<line x1="79.3333" y1="396" x2="79.3333" y2="404" stroke="#52514e" stroke-width="2" stroke-opacity="1.0" stroke-linecap="round"><title>refresh 第 1 个查询（全局 qidx=144）：对应段条目尚未轮到重编译，继续服务旧统计计划（结果仍正确）</title></line>
+<line x1="94" y1="396" x2="94" y2="404" stroke="#52514e" stroke-width="2" stroke-opacity="1.0" stroke-linecap="round"><title>refresh 第 2 个查询（全局 qidx=145）：对应段条目尚未轮到重编译，继续服务旧统计计划（结果仍正确）</title></line>
+<line x1="108.667" y1="396" x2="108.667" y2="404" stroke="#52514e" stroke-width="2" stroke-opacity="1.0" stroke-linecap="round"><title>refresh 第 3 个查询（全局 qidx=146）：对应段条目尚未轮到重编译，继续服务旧统计计划（结果仍正确）</title></line>
+<line x1="123.333" y1="396" x2="123.333" y2="404" stroke="#52514e" stroke-width="2" stroke-opacity="1.0" stroke-linecap="round"><title>refresh 第 4 个查询（全局 qidx=147）：对应段条目尚未轮到重编译，继续服务旧统计计划（结果仍正确）</title></line>
+<text x="79.3333" y="414" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">0</text>
+<text x="299.333" y="414" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">15</text>
+<text x="519.333" y="414" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">30</text>
+<text x="739.333" y="414" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">45</text>
+<text x="944.667" y="414" font-size="10.5" fill="#52514e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">59</text>
+<polyline points="944.667,96 958,102 964,102" fill="none" stroke="#2a78d6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"></polyline>
+<circle cx="964" cy="102" r="2.4" fill="#2a78d6" stroke="none" stroke-width="1.0"></circle>
+<text x="972" y="106" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">自适应·渐进 10 条</text>
+<polyline points="944.667,96 958,120 964,120" fill="none" stroke="#6250d6" stroke-width="1.1" stroke-dasharray="6 3" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"></polyline>
+<circle cx="964" cy="120" r="2.4" fill="#6250d6" stroke="none" stroke-width="1.0"></circle>
+<text x="972" y="124" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">自适应·全量 10 条</text>
+<polyline points="944.667,186 958,182 964,182" fill="none" stroke="#eb6834" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"></polyline>
+<circle cx="964" cy="182" r="2.4" fill="#eb6834" stroke="none" stroke-width="1.0"></circle>
+<text x="972" y="186" font-size="11.5" fill="#0b0b0b" text-anchor="start" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">固定区间 7 条</text>
+<text x="72" y="488" font-size="10.5" fill="#52514e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif">注：按语句复用只有 1 条计划、refresh 内 1 次 stats 重编译（见报告 §7 表），本图只对比三种区间粒度策略；rug 为 adaptive 预算 1 时仍服务旧计划的查询。</text>
+</svg>

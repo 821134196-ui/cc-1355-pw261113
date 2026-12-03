@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>plan_cache_lab 图表</title>
+<style>
+ body { margin:0; padding:24px; background:#fcfcfb; color:#0b0b0b;
+   font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif; }
+ h1 { font-size:20px; margin:0 0 16px; }
+ figure { margin:0 0 28px; background:#fff; border:1px solid #e4e2da;
+   border-radius:10px; padding:14px; overflow-x:auto; }
+ figcaption { font-weight:700; margin-bottom:10px; font-size:14px; }
+ img { width:100%; max-width:1240px; height:auto; display:block; }
+</style>
+</head>
+<body>
+<h1>本地计划缓存 × 执行反馈通道 — 对照图表</h1>
+<figure><figcaption>累计页读量时间线</figcaption><img src="cumulative_reads.svg" alt="累计页读量时间线" loading="lazy"></figure>
+<figure><figcaption>缓存占用（条目 / KiB）</figcaption><img src="cache_occupancy.svg" alt="缓存占用（条目 / KiB）" loading="lazy"></figure>
+<figure><figcaption>收敛扫描逐参数读量</figcaption><img src="param_reads_bars.svg" alt="收敛扫描逐参数读量" loading="lazy"></figure>
+<figure><figcaption>渐进重编译进度</figcaption><img src="recompile_progress.svg" alt="渐进重编译进度" loading="lazy"></figure>
+<figure><figcaption>反馈串用最小复现</figcaption><img src="contamination.svg" alt="反馈串用最小复现" loading="lazy"></figure>
+</body>
+</html>
